@@ -1,0 +1,8 @@
+opencv-python
+numpy
+matplotlib
+mmpose>=1.2.0
+mmdet>=3.0.0
+mmengine>=0.10.3
+mmcv>=2.0.0
+torch>=1.10
